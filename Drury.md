@@ -81,7 +81,12 @@ No "full opener" relay step exists here — 2<span class="r">♦</span> is respo
 
 **After 2<span class="r">♦</span> (full opener, 1<span class="r">♥</span> auctions only):** responder corrects to 2<span class="r">♥</span> by default. With something extra, or at the very top of the Drury range, responder shows it instead — there's no fixed structure here, it's judgment (new suit, raise, whatever best describes the hand).
 
-**After 2<span class="r">♥</span> (shape, 1♠ auctions only):** responder passes if they also hold 4 hearts (the 2-level heart fit may play better than returning to spades); corrects to 2♠ with no heart fit and nothing extra; or, at the top of the range, shows it with judgment instead of just correcting.
+**After 2<span class="r">♥</span> (shape, 1♠ auctions only):** how willing responder is to pass depends on how good the known spade fit already is.
+
+- After **2♣** (3-card support — only an 8-card spade fit is known): pass with also 4+ hearts, since an equal-or-better fit is worth taking.
+- After **2<span class="r">♦</span>** (4-card support — a 9-card spade fit is already confirmed): only pass with 5+ hearts *and* a better suit than the known spades — nothing less is an upgrade. Otherwise correct to 2♠.
+
+Either way, with nothing extra and no case for hearts, correct to 2♠; at the top of the range, show it with judgment instead of just correcting.
 
 ---
 
@@ -105,9 +110,10 @@ graph TD
     Opener -->|"17+, slam interest"| E["3 of the major — game forcing"]:::alerted
     Opener -->|"18-19, balanced"| F["2NT"]:::alerted
 
-    ShapeRelay --> R1{"Responder's hand?"}
-    R1 -->|"Also 4+ hearts"| Pass1["Pass — play 2♥"]
-    R1 -->|"Minimum, no heart fit"| Correct1["Correct to 2 of the major"]
+    ShapeRelay --> R1{"Responder's hand?<br/>(known spade fit: 8 cards after 2♣, 9 after 2♦)"}
+    R1 -->|"Bid 2♣, also 4+ hearts"| Pass1["Pass — play 2♥"]
+    R1 -->|"Bid 2♦, 5+ hearts & better suit"| Pass1
+    R1 -->|"No case for hearts"| Correct1["Correct to 2 of the major"]
     R1 -->|"Top of range / extra"| Try1["Show it — judgment"]
 
     FullRelay --> R2{"Responder's hand?"}
