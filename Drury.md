@@ -104,11 +104,11 @@ graph TD
 
     Opener -->|"Light / minimum"| A["Sign off at 2 of the major"]
     Opener -->|"Sound, shows the other major (1♠ auctions only)"| ShapeRelay["2♥ — 4+ hearts, not guaranteed opener"]
-    Opener -->|"Sound, no specific suit (1♥ auctions only)"| FullRelay["2♦ — full opener"]
-    Opener -->|"Sound, specific suit to ask about"| GT["New suit — game try"]:::alerted
+    Opener -->|"Sound, no specific suit (1♥ auctions only)"| FullRelay["2♦ — full opener"]:::alerted
+    Opener -->|"Sound, specific suit to ask about"| GT["New suit — game try"]
     Opener -->|"14-16, no slam interest"| D["4 of the major — to play"]
     Opener -->|"17+, slam interest"| E["3 of the major — game forcing"]:::alerted
-    Opener -->|"18-19, balanced"| F["2NT"]:::alerted
+    Opener -->|"18-19, balanced"| F["2NT"]
 
     ShapeRelay --> R1{"Responder's hand?<br/>(known spade fit: 8 cards after 2♣, 9 after 2♦)"}
     R1 -->|"Bid 2♣, also 4+ hearts"| Pass1["Pass — play 2♥"]
@@ -140,6 +140,6 @@ graph TD
 | Opener's 2<span class="r">♦</span> (full opener relay, 1<span class="r">♥</span> auctions) | Yes — doesn't promise diamonds |
 | Opener's 2<span class="r">♥</span> (shape, 1♠ auctions) | No — shows a real suit |
 | Opener's new-suit game try | No — natural-sounding |
-| Opener's 2NT (18–19 balanced) | Yes |
-| Opener's 3M (17+, game forcing) | Yes |
+| Opener's 2NT (18–19 balanced) | No — natural, balanced shape is already implied |
+| Opener's 3M (17+, game forcing) | Yes — ranks *below* 4M yet shows more strength |
 | Opener's 4M (14–16, to play) | No — natural |
