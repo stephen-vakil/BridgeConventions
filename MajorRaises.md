@@ -6,7 +6,7 @@
 - Use a preemptive 3M to show 4-card support with 0–5 points (alertable)
 - Use Splinter to show game-forcing 4 card support with a singleton or void.  Usually the singleton or void is not an honor.
 - Use Jacoby 2NT to show game-forcing **or better** 4 card support
-- Use Drury with a passed hand to show 3+ card support and at least a minimum hand
+- Use [**Drury**](Drury.md) with a passed hand to show 3+ card support and at least a minimum hand (see [Drury](Drury.md) for opener's rebid structure)
 - After a splinter bid, if opener has wasted honors in the short suit, opener usually will sign off in game
 
 ## When to choose splinter or Jacoby 2NT
