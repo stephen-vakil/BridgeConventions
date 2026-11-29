@@ -39,7 +39,7 @@ Opener's rebid after 2♣/2<span class="r">♦</span> reveals whether the 1♠/1
 | 2♠ / 3♣ / 3<span class="r">♦</span> | Game try — specific suit |
 | 2NT | 18–19, balanced |
 | 3<span class="r">♥</span> | 17+, game forcing, slam interest |
-| 4<span class="r">♥</span> | 14–16, no slam interest — bids game outright |
+| 4<span class="r">♥</span> | 15–16, no slam interest — bids game outright |
 
 ### After 1♠ – 2♣ (3-card support)
 
@@ -51,7 +51,7 @@ Opener's rebid after 2♣/2<span class="r">♦</span> reveals whether the 1♠/1
 | 2NT | 18–19, balanced |
 | 3♣ / 3<span class="r">♦</span> / 3<span class="r">♥</span> | Game try — specific suit |
 | 3♠ | 17+, game forcing, slam interest |
-| 4♠ | 14–16, no slam interest — bids game outright |
+| 4♠ | 15–16, no slam interest — bids game outright |
 
 ### After 1<span class="r">♥</span> – 2<span class="r">♦</span> (4-card support)
 
@@ -61,7 +61,7 @@ Opener's rebid after 2♣/2<span class="r">♦</span> reveals whether the 1♠/1
 | 2♠ / 3♣ / 3<span class="r">♦</span> | Game try — specific suit |
 | 2NT | 18–19, balanced |
 | 3<span class="r">♥</span> | 17+, game forcing, slam interest |
-| 4<span class="r">♥</span> | 14–16, no slam interest — bids game outright |
+| 4<span class="r">♥</span> | 15–16, no slam interest — bids game outright |
 
 No "full opener" relay step exists here — 2<span class="r">♦</span> is responder's own bid, so the very next call is the sign-off itself.
 
@@ -74,7 +74,7 @@ No "full opener" relay step exists here — 2<span class="r">♦</span> is respo
 | 2NT | 18–19, balanced |
 | 3♣ / 3<span class="r">♦</span> / 3<span class="r">♥</span> | Game try — specific suit |
 | 3♠ | 17+, game forcing, slam interest |
-| 4♠ | 14–16, no slam interest — bids game outright |
+| 4♠ | 15–16, no slam interest — bids game outright |
 
 Same as above — no "full opener" relay step here either, since 2<span class="r">♦</span> is already responder's own bid.
 
@@ -95,7 +95,7 @@ Either way, with nothing extra and no case for hearts, correct to 2♠; at the t
 
 ## Continuing After a Game Try
 
-Accept with help in the **specific suit asked** — a control, shortness, or real length/quality there — not just because you're at the top of the Drury range. The math makes this concrete: opener's game try shows roughly 12–13 (too marginal to commit to game alone, but not big enough for the 14–16 direct raise), so even opposite a responder maximum of 11–12 the combined count barely clears game values — there's no room for points you can't use. A 12 with nothing in the tried suit still declines; a 10 with great shape and perfect help there might still be worth a shot.
+Accept with help in the **specific suit asked** — a control, shortness, or real length/quality there — not just because you're at the top of the Drury range. The math makes this concrete: opener's game try shows roughly 12–14 (too marginal to commit to game alone, but not big enough for the 15–16 direct raise), so even opposite a responder maximum of 11–12 the combined count barely clears game values — there's no room for points you can't use. A 12 with nothing in the tried suit still declines; a 10 with great shape and perfect help there might still be worth a shot.
 
 ---
 
@@ -109,7 +109,7 @@ graph TD
     Opener -->|"Sound, shows the other major (1♠ auctions only)"| ShapeRelay["2♥ — 4+ hearts, not guaranteed opener"]
     Opener -->|"Sound, no specific suit (after a 2♣ response only)"| FullRelay["2♦ — full opener"]:::alerted
     Opener -->|"Sound, specific suit to ask about"| GT["New suit — game try"]
-    Opener -->|"14-16, no slam interest"| D["4 of the major — to play"]
+    Opener -->|"15-16, no slam interest"| D["4 of the major — to play"]
     Opener -->|"17+, slam interest"| E["3 of the major — game forcing"]:::alerted
     Opener -->|"18-19, balanced"| F["2NT"]
 
@@ -145,4 +145,4 @@ graph TD
 | Opener's new-suit game try | No — natural-sounding |
 | Opener's 2NT (18–19 balanced) | No — natural, balanced shape is already implied |
 | Opener's 3M (17+, game forcing) | Yes — ranks *below* 4M yet shows more strength |
-| Opener's 4M (14–16, to play) | No — natural |
+| Opener's 4M (15–16, to play) | No — natural |

@@ -155,8 +155,7 @@
 | [Drury 2<span class="r">♦</span>](Drury.md) | Passed hand, 4-card support |
 | [Drury 3M raise](Drury.md) | Passed hand, minimum, 4-card support (preemptive) |
 | [Drury 3 of a minor](Drury.md) | Passed hand, natural, 6+ cards, 10+ pts |
-| [Drury opener's 2<span class="r">♦</span> relay](Drury.md) | After 1<span class="r">♥</span>–2♣: full opener, no specific suit yet |
-| [Drury opener's 2NT](Drury.md) | 18–19, balanced |
+| [Drury opener's 2<span class="r">♦</span> relay](Drury.md) | After any 2♣ response: full opener, no specific suit yet |
 | [Drury opener's 3M](Drury.md) | 17+, game forcing, slam interest |
 | [Inverted minor raise](InvertedMinors.md) | Forcing, 10+ pts, no 4-card major |
 | [New Minor Forcing](NewMinorForcing.md) | After 1m – 1M – 1NT or 2NT |
