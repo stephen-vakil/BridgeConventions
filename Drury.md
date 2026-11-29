@@ -82,7 +82,7 @@ Same as above — no "full opener" relay step here either, since 2<span class="r
 
 ## Continuing After a Relay
 
-**After 2<span class="r">♦</span> (full opener):** available after any 2♣ response (3-card support), regardless of major — diamonds is always a cheap step below both majors. Never available after a 2<span class="r">♦</span> response, since diamonds is already used. Responder corrects to 2 of the major by default. With something extra, or at the very top of the Drury range, responder shows it instead — there's no fixed structure here, it's judgment (new suit, raise, whatever best describes the hand).
+**After 2<span class="r">♦</span> (full opener):** available after any 2♣ response (3-card support), regardless of major — diamonds is always a cheap step below both majors. Never available after a 2<span class="r">♦</span> response, since diamonds is already used. Responder corrects to 2 of the major with a minimum; bids **3 of the major to invite game** with extras or the top of the Drury range; anything further afield (a new suit, say) is judgment, for a genuinely unusual hand.
 
 **After 2<span class="r">♥</span> (shape, 1♠ auctions only):** how willing responder is to pass depends on how good the known spade fit already is.
 
@@ -129,7 +129,7 @@ graph TD
 
     FullRelay --> R2{"Responder's hand?"}
     R2 -->|Minimum| Correct2["Correct to 2 of the major"]
-    R2 -->|"Extra, or top of range"| Try2["Show it — judgment"]
+    R2 -->|"Extra, or top of range"| Try2["3 of the major — invite"]
 
     GT --> R3{"Help in that suit?"}
     R3 -->|Yes| Game["Bid game"]
@@ -149,7 +149,8 @@ graph TD
 | Bid | Alert? |
 |-----|--------|
 | Responder's 2♣ / 2<span class="r">♦</span> (Drury) | Yes |
-| Responder's 3M (minimum, 4-card raise) | Yes — preemptive-ish |
+| Responder's 3M (minimum, 4-card raise — first bid) | Yes — preemptive-ish |
+| Responder's 3M (invite, after opener's 2♦ relay) | No — natural-sounding jump invite |
 | Responder's 3 of a minor (natural, 6+/10+) | Yes |
 | Opener's 2M (sign off) | No — natural |
 | Opener's 2<span class="r">♦</span> (full opener relay, after 2♣ only) | Yes — doesn't promise diamonds |
