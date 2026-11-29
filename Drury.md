@@ -99,6 +99,14 @@ Accept with help in the **specific suit asked** — a control, shortness, or rea
 
 ---
 
+## Continuing After 3M (Slam Try)
+
+Opener's 3M (17+) is game forcing, so there's no rush. Responder cue-bids controls up the line to keep exploring, stopping once there's no more room below game (4NT, when the picture's clear enough, asks for keycards as usual).
+
+Bidding 4M directly — skipping any cue bids — signs off: no slam interest from responder. That doesn't necessarily end it, though. Opener already showed extras by bidding 3M in the first place, so with a hand that still looks promising, opener can press on past the sign-off instead of settling.
+
+---
+
 ## Decision Map
 
 ```mermaid
@@ -126,6 +134,10 @@ graph TD
     GT --> R3{"Help in that suit?"}
     R3 -->|Yes| Game["Bid game"]
     R3 -->|No| Decline["Sign off — even with a good hand"]
+
+    E --> R4{"Responder's hand?"}
+    R4 -->|"Slam interest"| Cue["Cue-bid controls, then 4NT (RKC)"]
+    R4 -->|"No slam interest"| SignOff3["Bid 4M — opener may still press on"]
 
     classDef alerted fill:#FFC0CB,stroke:#ff0000,stroke-width:2px;
 ```
