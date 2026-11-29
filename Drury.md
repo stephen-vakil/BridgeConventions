@@ -45,6 +45,7 @@ Opener's rebid after 2♣/2<span class="r">♦</span> reveals whether the 1♠/1
 
 | Opener's bid | Meaning |
 |--------------|---------|
+| 2<span class="r">♦</span> | Full opener — relay, strength not yet pinned down |
 | 2<span class="r">♥</span> | 4+ hearts (5/4 shape) — shows shape, not guaranteed a full opener |
 | 2♠ | Minimum/light — no game interest, sign off |
 | 2NT | 18–19, balanced |
@@ -75,11 +76,13 @@ No "full opener" relay step exists here — 2<span class="r">♦</span> is respo
 | 3♠ | 17+, game forcing, slam interest |
 | 4♠ | 14–16, no slam interest — bids game outright |
 
+Same as above — no "full opener" relay step here either, since 2<span class="r">♦</span> is already responder's own bid.
+
 ---
 
 ## Continuing After a Relay
 
-**After 2<span class="r">♦</span> (full opener, 1<span class="r">♥</span> auctions only):** responder corrects to 2<span class="r">♥</span> by default. With something extra, or at the very top of the Drury range, responder shows it instead — there's no fixed structure here, it's judgment (new suit, raise, whatever best describes the hand).
+**After 2<span class="r">♦</span> (full opener):** available after any 2♣ response (3-card support), regardless of major — diamonds is always a cheap step below both majors. Never available after a 2<span class="r">♦</span> response, since diamonds is already used. Responder corrects to 2 of the major by default. With something extra, or at the very top of the Drury range, responder shows it instead — there's no fixed structure here, it's judgment (new suit, raise, whatever best describes the hand).
 
 **After 2<span class="r">♥</span> (shape, 1♠ auctions only):** how willing responder is to pass depends on how good the known spade fit already is.
 
@@ -104,7 +107,7 @@ graph TD
 
     Opener -->|"Light / minimum"| A["Sign off at 2 of the major"]
     Opener -->|"Sound, shows the other major (1♠ auctions only)"| ShapeRelay["2♥ — 4+ hearts, not guaranteed opener"]
-    Opener -->|"Sound, no specific suit (1♥ auctions only)"| FullRelay["2♦ — full opener"]:::alerted
+    Opener -->|"Sound, no specific suit (after a 2♣ response only)"| FullRelay["2♦ — full opener"]:::alerted
     Opener -->|"Sound, specific suit to ask about"| GT["New suit — game try"]
     Opener -->|"14-16, no slam interest"| D["4 of the major — to play"]
     Opener -->|"17+, slam interest"| E["3 of the major — game forcing"]:::alerted
@@ -137,7 +140,7 @@ graph TD
 | Responder's 3M (minimum, 4-card raise) | Yes — preemptive-ish |
 | Responder's 3 of a minor (natural, 6+/10+) | Yes |
 | Opener's 2M (sign off) | No — natural |
-| Opener's 2<span class="r">♦</span> (full opener relay, 1<span class="r">♥</span> auctions) | Yes — doesn't promise diamonds |
+| Opener's 2<span class="r">♦</span> (full opener relay, after 2♣ only) | Yes — doesn't promise diamonds |
 | Opener's 2<span class="r">♥</span> (shape, 1♠ auctions) | No — shows a real suit |
 | Opener's new-suit game try | No — natural-sounding |
 | Opener's 2NT (18–19 balanced) | No — natural, balanced shape is already implied |
